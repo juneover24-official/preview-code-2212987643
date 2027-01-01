@@ -1,7 +1,7 @@
 {
   "qq_number": "2212987643",
   "group_number": "1026833525",
-  "updated_at": "2027-01-01T07:18:24+00:00",
+  "updated_at": "2027-01-01T07:18:33+00:00",
   "skins": [
     {
       "name": "永会172",
@@ -44,6 +44,13 @@
       "thumb": "永会173.bds_py_26_light_thumb.png",
       "full": "永会173.bds_py_26_light_thumb.png",
       "file_id": "92b0644647235053ce05c0e3658759bb"
+    },
+    {
+      "name": "永会173",
+      "file": "永会173.bdi",
+      "thumb": "永会173.bdi_py_26_light_thumb.png",
+      "full": "永会173.bdi_py_26_light_thumb.png",
+      "file_id": "416248cb00544aa02090b4f491cf3ce0"
     }
   ]
 }
